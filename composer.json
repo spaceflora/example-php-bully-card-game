@@ -1,7 +1,7 @@
 {
     "name": "spaceflora/example-php-bully-card-game",
     "require-dev": {
-        "phpunit/phpunit": "^9.0"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload": {
         "psr-4": {
